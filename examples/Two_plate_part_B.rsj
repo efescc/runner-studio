@@ -1,0 +1,153 @@
+{
+  "name": "Two-plate part: runners Ø4.5, gates Ø1.20 / Ø1.25",
+  "layout": "custom",
+  "n_cav": 8,
+  "cav_W": 20.0,
+  "cav_L": 40.0,
+  "cav_H": 2.0,
+  "first": 30.0,
+  "pitch": 60.0,
+  "L_branch": 15.0,
+  "L_gate": 1.5,
+  "R_min": 30.0,
+  "gap": 5.0,
+  "a": 7.5,
+  "sprue_D": 6.0,
+  "sprue_L": 25.0,
+  "mat": {
+    "name": "PP, generic",
+    "model": "cross_wlf",
+    "m": 4357.285099189038,
+    "n": 0.3595281724338397,
+    "cross": {
+      "n": 0.3083,
+      "tau_star": 16834.4,
+      "D1": 67266600000000.0,
+      "D2": 263.15,
+      "A1": 30.441,
+      "A2": 51.6
+    },
+    "rho": 900.0,
+    "alpha": 8e-08,
+    "T_melt": 230.0,
+    "T_mold": 40.0,
+    "T_eject": 93.0,
+    "gdot_max": 100000.0,
+    "price": 1.5,
+    "source": "Cross-WLF coefficients of the generic PP grade of Autodesk Moldflow Adviser 2027 (D3 = 0)."
+  },
+  "t_fill": 1.0,
+  "F_max": null,
+  "p_max": null,
+  "shot_max": null,
+  "rate_per_h": 30.0,
+  "t_reset": 8.4,
+  "calibrate": false,
+  "cal_p": 12.484,
+  "cal_F": 4.341,
+  "correction": true,
+  "e_gate": 29.1,
+  "objective": "volume",
+  "free_tfill": false,
+  "free_sprue": false,
+  "spread": 2.0,
+  "freeze_rule": true,
+  "gate_lo": 0.4,
+  "gate_hi": 1.0,
+  "D_runner_max": 10.0,
+  "step_runner": 0.5,
+  "step_gate": 0.05,
+  "ratio_max": 2.0,
+  "diameters": {
+    "arm1": 4.5,
+    "arm2": 4.5,
+    "gate1": 1.2,
+    "gate2": 1.25
+  },
+  "fixed_groups": [],
+  "custom": {
+    "nodes": [
+      {
+        "name": "S",
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "name": "GP1",
+        "x": 46.5,
+        "y": 0.0
+      },
+      {
+        "name": "GP2",
+        "x": -46.5,
+        "y": 0.0
+      },
+      {
+        "name": "R1",
+        "x": 45.0,
+        "y": 0.0
+      },
+      {
+        "name": "R2",
+        "x": -45.0,
+        "y": -0.0
+      }
+    ],
+    "segs": [
+      {
+        "a": "S",
+        "b": "R1",
+        "kind": "runner",
+        "D": 5.0,
+        "group": "arm1",
+        "L": ""
+      },
+      {
+        "a": "R1",
+        "b": "GP1",
+        "kind": "gate",
+        "D": 1.8,
+        "group": "gate1",
+        "L": ""
+      },
+      {
+        "a": "S",
+        "b": "R2",
+        "kind": "runner",
+        "D": 5.0,
+        "group": "arm2",
+        "L": ""
+      },
+      {
+        "a": "R2",
+        "b": "GP2",
+        "kind": "gate",
+        "D": 1.8,
+        "group": "gate2",
+        "L": ""
+      }
+    ],
+    "cavs": [
+      {
+        "name": "P1",
+        "node": "GP1",
+        "ang": 0.0,
+        "W": 8.0,
+        "L": 15.5,
+        "H": 3.0,
+        "V": 341.4637
+      },
+      {
+        "name": "P2",
+        "node": "GP2",
+        "ang": 180.0,
+        "W": 8.0,
+        "L": 15.5,
+        "H": 3.0,
+        "V": 372.0
+      }
+    ],
+    "sprue": "S"
+  },
+  "thermal": true
+}

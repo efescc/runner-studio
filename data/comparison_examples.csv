@@ -1,0 +1,21 @@
+example,what_changes,case,model_pressure_MPa,moldflow_pressure_MPa,model_clamp_t,moldflow_clamp_t,note
+1 Hand balancing,inner branch diameter,all branches 4.00 mm,12.43,12.87,5.12,4.875,PP 230/40 degC 1.0 s
+1 Hand balancing,inner branch diameter,inner branch 3.16 mm,12.36,12.86,5.03,4.760,
+1 Hand balancing,inner branch diameter,inner branch 2.33 mm,12.23,12.48,4.98,4.34,
+2 Flow models,test part design,two-plate part A (runner 5 / gates 1.8 mm),5.19,5.19,0.23,0.209,basic 0.95 MPa; with entrance loss 5.11 MPa
+2 Flow models,test part design,two-plate part B (runner 4.5 / gates 1.20 and 1.25 mm),7.31,7.62,0.315,0.327,
+3 Process conditions,melt / mold / fill time,200 / 20 degC and 2.0 s,20.36,14.68,8.35,4.95,outside the tuned range
+3 Process conditions,melt / mold / fill time,260 / 70 degC and 0.5 s,10.35,9.77,4.11,2.89,
+4 Tapered gate,gate cone 3 to 1 mm,fishbone with all runners 5 mm,15.19,14.96,6.00,,Moldflow clamp force not recorded
+4 Tapered gate,gate cone 3 to 1 mm,two-plate part,6.47,6.08,0.29,0.262,
+5 Gate shape,gate cross-section,round 1.6 mm,12.43,12.87,5.12,4.875,
+5 Gate shape,gate cross-section,half-round 2.3 mm,12.66,12.99,5.23,4.925,
+5 Gate shape,gate cross-section,rectangular 2.0 x 1.0 mm,12.95,13.18,5.36,5.002,
+6 Cavity shape,disk instead of plate,8 disks,10.77,,4.20,,model only
+7 Material,ABS instead of PP,fishbone baseline at 230 / 50 degC,91.59,38.08,46.69,14.55,documented failure of the thermal model
+8 Layout,H instead of fishbone,H layout with 8 cavities,12.08,12.37,2.33,2.458,
+9 Optimize,least runner volume,optimized fishbone,11.93,13.02,4.67,4.70,imbalance 1.9 % (model) and 4.6 % (Moldflow)
+10 Optimize with a limit,pressure limit 11 MPa,optimized fishbone,10.91,12.16,4.42,4.65,
+11 Wizard geometry change,gate edge of a thin strip,short-edge gate,30.15,31.70,11.75,15.01,strip 25 x 80 x 1.2 mm
+11 Wizard geometry change,gate edge of a thin strip,long-edge gate,38.29,36.73,5.09,10.15,
+12 Wizard from scratch,plate 260 x 120 mm and 6 t machine,fishbone with 8 cavities,,,3.12,,model only; runner volume 2.67 cm3
